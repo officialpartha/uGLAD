@@ -1,0 +1,31 @@
+dataset,kind,seed,auroc_global,auroc_local,auroc_fused
+synthetic,level shift (out of range),0,0.9113,0.7638,0.7638
+synthetic,sign flip (in range),0,0.53,0.624,0.6155
+synthetic,level shift (out of range),1,0.838,0.7875,0.7875
+synthetic,sign flip (in range),1,0.6237,0.6441,0.6401
+synthetic,level shift (out of range),2,0.815,0.7925,0.7925
+synthetic,sign flip (in range),2,0.6275,0.658,0.656
+synthetic,level shift (out of range),3,0.9334,0.8038,0.8038
+synthetic,sign flip (in range),3,0.6802,0.6681,0.6626
+synthetic,level shift (out of range),4,0.8283,0.7762,0.7762
+synthetic,sign flip (in range),4,0.6885,0.6453,0.6596
+ai4i,level shift (out of range),0,0.999,1.0,1.0
+ai4i,sign flip (in range),0,0.7322,0.9084,0.8954
+ai4i,level shift (out of range),1,0.9623,0.995,0.9938
+ai4i,sign flip (in range),1,0.7411,0.9124,0.8933
+ai4i,level shift (out of range),2,0.9875,1.0,0.9962
+ai4i,sign flip (in range),2,0.7626,0.9088,0.8907
+ai4i,level shift (out of range),3,0.9677,0.995,0.9938
+ai4i,sign flip (in range),3,0.7011,0.9058,0.8826
+ai4i,level shift (out of range),4,0.9898,0.9988,0.9988
+ai4i,sign flip (in range),4,0.8231,0.924,0.9202
+nab-machine,level shift (out of range),0,0.9807,0.9944,0.99
+nab-machine,sign flip (in range),0,0.6827,0.8732,0.8333
+nab-machine,level shift (out of range),1,0.982,0.9947,0.9912
+nab-machine,sign flip (in range),1,0.6458,0.9144,0.8604
+nab-machine,level shift (out of range),2,0.7073,0.9839,0.9338
+nab-machine,sign flip (in range),2,0.3148,0.8793,0.7434
+nab-machine,level shift (out of range),3,0.9838,0.9865,0.9775
+nab-machine,sign flip (in range),3,0.8307,0.8797,0.8467
+nab-machine,level shift (out of range),4,0.9368,0.9893,0.9575
+nab-machine,sign flip (in range),4,0.605,0.8936,0.8108

@@ -1,0 +1,136 @@
+experiment,dataset,method,setting,auroc,aupr
+int8-ablation,synthetic,global,,0.9887,0.9727
+int8-ablation,synthetic,local,,0.9912,0.9786
+int8-ablation,synthetic,max,,0.9854,0.9648
+int8-ablation,synthetic,mean,,0.995,0.9877
+int8-ablation,synthetic,global (weighted),,0.9887,0.9727
+int8-ablation,synthetic,local (weighted),,0.9904,0.9766
+int8-ablation,synthetic,max (weighted),,0.985,0.9639
+int8-ablation,synthetic,mean (weighted),,0.9946,0.9867
+proto-vs-kmeans,synthetic,Proto-LOF int8 + cal,,0.9912,0.9786
+proto-vs-kmeans,synthetic,Proto-LOF-W int8 + cal,,0.9904,0.9766
+proto-vs-kmeans,synthetic,k-means int8 + cal,,0.9879,0.9707
+int8-ablation,ai4i,global,,0.8685,0.417
+int8-ablation,ai4i,local,,0.8293,0.4568
+int8-ablation,ai4i,max,,0.8974,0.4881
+int8-ablation,ai4i,mean,,0.863,0.4281
+int8-ablation,ai4i,global (weighted),,0.8685,0.417
+int8-ablation,ai4i,local (weighted),,0.8152,0.4541
+int8-ablation,ai4i,max (weighted),,0.8951,0.49
+int8-ablation,ai4i,mean (weighted),,0.8562,0.4216
+proto-vs-kmeans,ai4i,Proto-LOF int8 + cal,,0.8293,0.4568
+proto-vs-kmeans,ai4i,Proto-LOF-W int8 + cal,,0.8152,0.4541
+proto-vs-kmeans,ai4i,k-means int8 + cal,,0.8718,0.4586
+int8-ablation,nab-machine,global,,0.5633,0.1173
+int8-ablation,nab-machine,local,,0.6861,0.1978
+int8-ablation,nab-machine,max,,0.6486,0.1546
+int8-ablation,nab-machine,mean,,0.6157,0.1347
+int8-ablation,nab-machine,global (weighted),,0.5633,0.1173
+int8-ablation,nab-machine,local (weighted),,0.6999,0.2001
+int8-ablation,nab-machine,max (weighted),,0.6615,0.1594
+int8-ablation,nab-machine,mean (weighted),,0.6224,0.1362
+proto-vs-kmeans,nab-machine,Proto-LOF int8 + cal,,0.6861,0.1978
+proto-vs-kmeans,nab-machine,Proto-LOF-W int8 + cal,,0.6999,0.2001
+proto-vs-kmeans,nab-machine,k-means int8 + cal,,0.6399,0.1539
+int8-ablation,nab-ambient,global,,0.6719,0.2121
+int8-ablation,nab-ambient,local,,0.7142,0.2806
+int8-ablation,nab-ambient,max,,0.704,0.2644
+int8-ablation,nab-ambient,mean,,0.6997,0.2505
+int8-ablation,nab-ambient,global (weighted),,0.6719,0.2121
+int8-ablation,nab-ambient,local (weighted),,0.7109,0.2715
+int8-ablation,nab-ambient,max (weighted),,0.7039,0.2574
+int8-ablation,nab-ambient,mean (weighted),,0.7005,0.2541
+proto-vs-kmeans,nab-ambient,Proto-LOF int8 + cal,,0.7142,0.2806
+proto-vs-kmeans,nab-ambient,Proto-LOF-W int8 + cal,,0.7109,0.2715
+proto-vs-kmeans,nab-ambient,k-means int8 + cal,,0.7496,0.2721
+int8-ablation,ecg,global,,0.7832,0.748
+int8-ablation,ecg,local,,0.807,0.7389
+int8-ablation,ecg,max,,0.7864,0.7455
+int8-ablation,ecg,mean,,0.8082,0.7549
+int8-ablation,ecg,global (weighted),,0.7832,0.748
+int8-ablation,ecg,local (weighted),,0.7707,0.7035
+int8-ablation,ecg,max (weighted),,0.7828,0.7436
+int8-ablation,ecg,mean (weighted),,0.7889,0.7331
+proto-vs-kmeans,ecg,Proto-LOF int8 + cal,,0.807,0.7389
+proto-vs-kmeans,ecg,Proto-LOF-W int8 + cal,,0.7707,0.7035
+proto-vs-kmeans,ecg,k-means int8 + cal,,0.7679,0.6644
+kp-kq,nab-machine,"k_p=3, k_q=3",,0.6433,0.1621
+kp-kq,nab-machine,"k_p=3, k_q=5",,0.6465,0.1556
+kp-kq,nab-machine,"k_p=3, k_q=8",,0.6557,0.1573
+kp-kq,nab-machine,"k_p=3, k_q=16",,0.6561,0.1614
+kp-kq,nab-machine,"k_p=5, k_q=3",,0.6417,0.1614
+kp-kq,nab-machine,"k_p=5, k_q=5",,0.6486,0.1546
+kp-kq,nab-machine,"k_p=5, k_q=8",,0.6499,0.1549
+kp-kq,nab-machine,"k_p=5, k_q=16",,0.6585,0.1612
+kp-kq,nab-machine,"k_p=8, k_q=3",,0.618,0.1552
+kp-kq,nab-machine,"k_p=8, k_q=5",,0.6524,0.1606
+kp-kq,nab-machine,"k_p=8, k_q=8",,0.6764,0.167
+kp-kq,nab-machine,"k_p=8, k_q=16",,0.6747,0.172
+kp-kq,nab-machine,"k_p=16, k_q=3",,0.5621,0.123
+kp-kq,nab-machine,"k_p=16, k_q=5",,0.5824,0.1313
+kp-kq,nab-machine,"k_p=16, k_q=8",,0.6304,0.1575
+kp-kq,nab-machine,"k_p=16, k_q=16",,0.6909,0.1949
+kp-kq,ecg,"k_p=3, k_q=3",,0.7386,0.6751
+kp-kq,ecg,"k_p=3, k_q=5",,0.7484,0.7029
+kp-kq,ecg,"k_p=3, k_q=8",,0.7529,0.724
+kp-kq,ecg,"k_p=3, k_q=16",,0.7634,0.739
+kp-kq,ecg,"k_p=5, k_q=3",,0.7786,0.718
+kp-kq,ecg,"k_p=5, k_q=5",,0.7711,0.7293
+kp-kq,ecg,"k_p=5, k_q=8",,0.7625,0.7334
+kp-kq,ecg,"k_p=5, k_q=16",,0.7665,0.7406
+kp-kq,ecg,"k_p=8, k_q=3",,0.773,0.7366
+kp-kq,ecg,"k_p=8, k_q=5",,0.7864,0.7455
+kp-kq,ecg,"k_p=8, k_q=8",,0.7778,0.7439
+kp-kq,ecg,"k_p=8, k_q=16",,0.7757,0.7472
+kp-kq,ecg,"k_p=16, k_q=3",,0.7586,0.7305
+kp-kq,ecg,"k_p=16, k_q=5",,0.7616,0.7327
+kp-kq,ecg,"k_p=16, k_q=8",,0.7692,0.7426
+kp-kq,ecg,"k_p=16, k_q=16",,0.7824,0.7512
+D-K-sweep,ai4i,"D=8, K=8",,0.8571,0.4003
+D-K-sweep,ai4i,"D=8, K=16",,0.8518,0.419
+D-K-sweep,ai4i,"D=8, K=32",,0.8467,0.4117
+D-K-sweep,ai4i,"D=8, K=64",,0.8376,0.3806
+D-K-sweep,ai4i,"D=16, K=8",,0.8669,0.4268
+D-K-sweep,ai4i,"D=16, K=16",,0.8724,0.4521
+D-K-sweep,ai4i,"D=16, K=32",,0.8728,0.4447
+D-K-sweep,ai4i,"D=16, K=64",,0.8544,0.4182
+D-K-sweep,ai4i,"D=32, K=8",,0.89,0.4607
+D-K-sweep,ai4i,"D=32, K=16",,0.8911,0.4786
+D-K-sweep,ai4i,"D=32, K=32",,0.8974,0.4881
+D-K-sweep,ai4i,"D=32, K=64",,0.8807,0.4451
+D-K-sweep,ai4i,"D=64, K=8",,0.8728,0.4524
+D-K-sweep,ai4i,"D=64, K=16",,0.8602,0.4579
+D-K-sweep,ai4i,"D=64, K=32",,0.8326,0.4281
+D-K-sweep,ai4i,"D=64, K=64",,0.829,0.4088
+D-K-sweep,nab-machine,"D=8, K=8",,0.7238,0.2956
+D-K-sweep,nab-machine,"D=8, K=16",,0.7142,0.235
+D-K-sweep,nab-machine,"D=8, K=32",,0.7284,0.2607
+D-K-sweep,nab-machine,"D=8, K=64",,0.6745,0.1806
+D-K-sweep,nab-machine,"D=16, K=8",,0.674,0.2073
+D-K-sweep,nab-machine,"D=16, K=16",,0.6772,0.1836
+D-K-sweep,nab-machine,"D=16, K=32",,0.6987,0.1887
+D-K-sweep,nab-machine,"D=16, K=64",,0.6832,0.1841
+D-K-sweep,nab-machine,"D=32, K=8",,0.6642,0.1903
+D-K-sweep,nab-machine,"D=32, K=16",,0.6612,0.166
+D-K-sweep,nab-machine,"D=32, K=32",,0.6486,0.1546
+D-K-sweep,nab-machine,"D=32, K=64",,0.6666,0.1731
+D-K-sweep,nab-machine,"D=64, K=8",,0.6482,0.1881
+D-K-sweep,nab-machine,"D=64, K=16",,0.6828,0.1967
+D-K-sweep,nab-machine,"D=64, K=32",,0.7087,0.203
+D-K-sweep,nab-machine,"D=64, K=64",,0.677,0.1889
+D-K-sweep,ecg,"D=8, K=8",,0.7074,0.6839
+D-K-sweep,ecg,"D=8, K=16",,0.7462,0.722
+D-K-sweep,ecg,"D=8, K=32",,0.7688,0.7327
+D-K-sweep,ecg,"D=8, K=64",,0.822,0.7519
+D-K-sweep,ecg,"D=16, K=8",,0.7115,0.6715
+D-K-sweep,ecg,"D=16, K=16",,0.7534,0.7223
+D-K-sweep,ecg,"D=16, K=32",,0.7509,0.728
+D-K-sweep,ecg,"D=16, K=64",,0.7858,0.7324
+D-K-sweep,ecg,"D=32, K=8",,0.7304,0.6869
+D-K-sweep,ecg,"D=32, K=16",,0.7577,0.7312
+D-K-sweep,ecg,"D=32, K=32",,0.758,0.7343
+D-K-sweep,ecg,"D=32, K=64",,0.79,0.7312
+D-K-sweep,ecg,"D=64, K=8",,0.7349,0.7069
+D-K-sweep,ecg,"D=64, K=16",,0.772,0.743
+D-K-sweep,ecg,"D=64, K=32",,0.7568,0.7391
+D-K-sweep,ecg,"D=64, K=64",,0.7864,0.7455

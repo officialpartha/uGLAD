@@ -1,0 +1,11 @@
+\begin{tabular}{lccc}
+\toprule
+Method & frequency step & load step & gradual ramp \\
+\midrule
+static model (no adaptation) & 0.855\,\scriptsize$\pm$0.020 (0.29) & 0.555\,\scriptsize$\pm$0.004 (0.89) & 0.878\,\scriptsize$\pm$0.019 (0.24) \\
+\mug{} stream update & \textbf{0.989\,\scriptsize$\pm$0.004 (0.02)} & \textbf{0.986\,\scriptsize$\pm$0.004 (0.03)} & \textbf{0.990\,\scriptsize$\pm$0.004 (0.02)} \\
+running re-standardization & 0.983\,\scriptsize$\pm$0.014 (0.03) & 0.986\,\scriptsize$\pm$0.008 (0.03) & 0.993\,\scriptsize$\pm$0.003 (0.01) \\
+periodic full refit (on host) & 0.987\,\scriptsize$\pm$0.006 (0.03) & 0.984\,\scriptsize$\pm$0.011 (0.04) & 0.994\,\scriptsize$\pm$0.003 (0.02) \\
+online k-means distance & 0.981\,\scriptsize$\pm$0.010 (0.04) & 0.957\,\scriptsize$\pm$0.015 (0.09) & 0.956\,\scriptsize$\pm$0.004 (0.09) \\
+\bottomrule
+\end{tabular}

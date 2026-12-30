@@ -1,0 +1,19 @@
+\begin{tabular}{lccccc}
+\toprule
+Method & AUROC & VEB AUROC & SVEB AUROC & FPR at 1\% thr. & KB \\
+\midrule
+\mug{} (int8, deployed) & 0.801 & 0.914 & 0.578 & 0.009 & 3.04 \\
+\mug{} (float32) & 0.819 & 0.931 & 0.598 & 0.022 & 10.09 \\
+OC-SVM, RBF kernel (float32) & 0.818 & 0.941 & 0.579 & 0.084 & 8.20 \\
+Local Outlier Factor (float32) & 0.729 & 0.879 & 0.436 & 0.099 & 304.69 \\
+Isolation Forest (float32) & 0.776 & 0.943 & 0.449 & 0.008 & 93.79 \\
+k-means distance (int8, calib., $K{=}32$) & 0.743 & 0.921 & 0.393 & 0.088 & 1.31 \\
+k-means distance (int8, calib., $K{=}128$) & 0.737 & 0.911 & 0.396 & 0.313 & 4.50 \\
+Tiny autoencoder (int8, equal budget) & 0.785 & 0.913 & 0.535 & 0.009 & 2.71 \\
+Tiny autoencoder (int8, equal budget, calibrated) & 0.785 & 0.913 & 0.535 & 0.009 & 2.71 \\
+CBLOF (int8, calibrated) & 0.742 & 0.921 & 0.392 & 0.088 & 1.19 \\
+Summary LOF (int8, calibrated) & 0.772 & 0.902 & 0.518 & 0.008 & 2.38 \\
+\midrule
+\mug{} (int8), per-record median, the 15 test patients meeting the reporting rule & 0.938 & 0.944 & -- & -- & 3.04 \\
+\bottomrule
+\end{tabular}

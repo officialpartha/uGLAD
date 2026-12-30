@@ -1,0 +1,17 @@
+\begin{tabular}{lcccc}
+\toprule
+Method & 0 hp (extrapolation) & 1 hp & 2 hp & 3 hp (extrapolation) \\
+\midrule
+\mug{} (int8, deployed) & 0.500 & 0.993\,\scriptsize$\pm$0.001 & 0.993\,\scriptsize$\pm$0.001 & 0.500 \\
+\mug{} (int8) + top-bucket tie-break & 0.911\,\scriptsize$\pm$0.110 & 1.000\,\scriptsize$\pm$0.001 & 1.000\,\scriptsize$\pm$0.001 & 0.839\,\scriptsize$\pm$0.229 \\
+k-means distance (int8, calib., $K{=}32$) & 0.500 & 0.993\,\scriptsize$\pm$0.002 & 0.993\,\scriptsize$\pm$0.002 & 0.500 \\
+k-means distance (int8, calib., $K{=}32$) + tie-break & 1.000 & 1.000 & 1.000 & 1.000 \\
+k-means distance (int8, calib., $K{=}128$) & 0.500 & 0.991\,\scriptsize$\pm$0.002 & 0.991\,\scriptsize$\pm$0.002 & 0.500 \\
+Tiny autoencoder (int8, equal budget) & 1.000\,\scriptsize$\pm$0.000 & 0.999\,\scriptsize$\pm$0.001 & 0.999\,\scriptsize$\pm$0.001 & 1.000\,\scriptsize$\pm$0.000 \\
+Tiny autoencoder (int8, equal budget, calibrated) & 0.552\,\scriptsize$\pm$0.090 & 0.998\,\scriptsize$\pm$0.000 & 0.998\,\scriptsize$\pm$0.000 & 0.926\,\scriptsize$\pm$0.031 \\
+CBLOF (int8, calibrated) & 0.500 & 0.993\,\scriptsize$\pm$0.002 & 0.993\,\scriptsize$\pm$0.002 & 0.500 \\
+CBLOF (int8, calibrated) + tie-break & 1.000 & 1.000 & 1.000 & 1.000 \\
+OC-SVM, RBF kernel (float32) & 1.000 & 1.000 & 1.000 & 1.000 \\
+Local Outlier Factor (float32) & 1.000 & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}

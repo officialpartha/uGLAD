@@ -1,0 +1,151 @@
+dataset,seed,method,auroc
+synthetic,0,global,0.9887
+synthetic,0,local,0.9912
+synthetic,0,max,0.9854
+synthetic,0,mean,0.995
+synthetic,0,local (weighted),0.9904
+ai4i,0,global,0.8685
+ai4i,0,local,0.8293
+ai4i,0,max,0.8974
+ai4i,0,mean,0.863
+ai4i,0,local (weighted),0.8152
+nab-machine,0,global,0.5633
+nab-machine,0,local,0.6861
+nab-machine,0,max,0.6486
+nab-machine,0,mean,0.6157
+nab-machine,0,local (weighted),0.6999
+nab-ambient,0,global,0.6719
+nab-ambient,0,local,0.7142
+nab-ambient,0,max,0.704
+nab-ambient,0,mean,0.6997
+nab-ambient,0,local (weighted),0.7109
+ecg,0,global,0.7832
+ecg,0,local,0.807
+ecg,0,max,0.7864
+ecg,0,mean,0.8082
+ecg,0,local (weighted),0.7707
+cwru(load0),0,global,0.5
+cwru(load0),0,local,0.5
+cwru(load0),0,max,0.5
+cwru(load0),0,mean,0.5
+cwru(load0),0,max + tie-break,1.0
+synthetic,1,global,0.9937
+synthetic,1,local,0.9921
+synthetic,1,max,0.9883
+synthetic,1,mean,0.9977
+synthetic,1,local (weighted),0.9912
+ai4i,1,global,0.8383
+ai4i,1,local,0.8562
+ai4i,1,max,0.8805
+ai4i,1,mean,0.8668
+ai4i,1,local (weighted),0.8529
+nab-machine,1,global,0.6539
+nab-machine,1,local,0.7243
+nab-machine,1,max,0.726
+nab-machine,1,mean,0.6914
+nab-machine,1,local (weighted),0.739
+nab-ambient,1,global,0.6512
+nab-ambient,1,local,0.706
+nab-ambient,1,max,0.6729
+nab-ambient,1,mean,0.6926
+nab-ambient,1,local (weighted),0.7033
+ecg,1,global,0.8155
+ecg,1,local,0.7489
+ecg,1,max,0.8168
+ecg,1,mean,0.8251
+ecg,1,local (weighted),0.7665
+cwru(load0),1,global,0.5
+cwru(load0),1,local,0.5
+cwru(load0),1,max,0.5
+cwru(load0),1,mean,0.5
+cwru(load0),1,max + tie-break,0.9999
+synthetic,2,global,0.9925
+synthetic,2,local,0.9912
+synthetic,2,max,0.9871
+synthetic,2,mean,0.9967
+synthetic,2,local (weighted),0.9912
+ai4i,2,global,0.8867
+ai4i,2,local,0.8468
+ai4i,2,max,0.8734
+ai4i,2,mean,0.8784
+ai4i,2,local (weighted),0.8422
+nab-machine,2,global,0.5934
+nab-machine,2,local,0.6844
+nab-machine,2,max,0.6569
+nab-machine,2,mean,0.6383
+nab-machine,2,local (weighted),0.7215
+nab-ambient,2,global,0.6985
+nab-ambient,2,local,0.7141
+nab-ambient,2,max,0.706
+nab-ambient,2,mean,0.7151
+nab-ambient,2,local (weighted),0.7093
+ecg,2,global,0.8173
+ecg,2,local,0.7721
+ecg,2,max,0.793
+ecg,2,mean,0.8095
+ecg,2,local (weighted),0.7686
+cwru(load0),2,global,0.4953
+cwru(load0),2,local,0.5
+cwru(load0),2,max,0.5
+cwru(load0),2,mean,0.4953
+cwru(load0),2,max + tie-break,0.8333
+synthetic,3,global,0.9763
+synthetic,3,local,0.9925
+synthetic,3,max,0.9896
+synthetic,3,mean,0.9924
+synthetic,3,local (weighted),0.9929
+ai4i,3,global,0.8483
+ai4i,3,local,0.842
+ai4i,3,max,0.8649
+ai4i,3,mean,0.8585
+ai4i,3,local (weighted),0.8412
+nab-machine,3,global,0.5979
+nab-machine,3,local,0.6952
+nab-machine,3,max,0.6732
+nab-machine,3,mean,0.6474
+nab-machine,3,local (weighted),0.7253
+nab-ambient,3,global,0.7054
+nab-ambient,3,local,0.7295
+nab-ambient,3,max,0.7041
+nab-ambient,3,mean,0.73
+nab-ambient,3,local (weighted),0.7258
+ecg,3,global,0.8227
+ecg,3,local,0.8007
+ecg,3,max,0.8032
+ecg,3,mean,0.8301
+ecg,3,local (weighted),0.7887
+cwru(load0),3,global,0.5165
+cwru(load0),3,local,0.5
+cwru(load0),3,max,0.5
+cwru(load0),3,mean,0.5165
+cwru(load0),3,max + tie-break,0.7565
+synthetic,4,global,0.9928
+synthetic,4,local,0.9896
+synthetic,4,max,0.985
+synthetic,4,mean,0.9974
+synthetic,4,local (weighted),0.99
+ai4i,4,global,0.8162
+ai4i,4,local,0.8321
+ai4i,4,max,0.8601
+ai4i,4,mean,0.8449
+ai4i,4,local (weighted),0.8316
+nab-machine,4,global,0.6713
+nab-machine,4,local,0.707
+nab-machine,4,max,0.7081
+nab-machine,4,mean,0.7027
+nab-machine,4,local (weighted),0.7365
+nab-ambient,4,global,0.6664
+nab-ambient,4,local,0.7154
+nab-ambient,4,max,0.6875
+nab-ambient,4,mean,0.7018
+nab-ambient,4,local (weighted),0.7284
+ecg,4,global,0.7786
+ecg,4,local,0.807
+ecg,4,max,0.7932
+ecg,4,mean,0.8115
+ecg,4,local (weighted),0.7981
+cwru(load0),4,global,0.5042
+cwru(load0),4,local,0.5
+cwru(load0),4,max,0.5
+cwru(load0),4,mean,0.5042
+cwru(load0),4,max + tie-break,0.9667

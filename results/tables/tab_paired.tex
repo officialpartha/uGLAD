@@ -1,0 +1,21 @@
+\begin{tabular}{llcc||llcc||llcc}
+\toprule
+Dataset & \mug{} int8 versus & $\Delta$AUROC & Holm $p$ & Dataset & \mug{} int8 versus & $\Delta$AUROC & Holm $p$ & Dataset & \mug{} int8 versus & $\Delta$AUROC & Holm $p$ \\
+\midrule
+AI4I 2020 & CBLOF (int8, calibrated) & +0.015 & 1.000  & MIT-BIH ECG & Tiny autoencoder (int8, equal budget) & +0.015 & 1.000  & NAB machine & PCA (int8, calibrated) & +0.132$^{*}$ & 0.031  \\
+AI4I 2020 & HBOS (int8, calibrated) & +0.025 & 0.464  & MIT-BIH ECG & k-means distance (int8, calib., $K{=}32$) & +0.058 & 1.000  & NAB machine & Summary LOF (int8, calibrated) & -0.045 & 1.000  \\
+AI4I 2020 & Mahalanobis (int8, calibrated) & +0.024 & 0.448  & MIT-BIH ECG & k-means distance (int8, calib., $K{=}128$) & +0.064 & 1.000  & NAB machine & Tiny autoencoder (int8, equal budget, calibrated) & -0.051 & 1.000  \\
+AI4I 2020 & PCA (int8, calibrated) & +0.117$^{**}$ & 0.002  & NAB ambient & CBLOF (int8, calibrated) & -0.028 & 1.000  & NAB machine & Tiny autoencoder (int8, equal budget) & -0.051 & 1.000  \\
+AI4I 2020 & Summary LOF (int8, calibrated) & +0.037 & 0.136  & NAB ambient & HBOS (int8, calibrated) & +0.064 & 0.051  & NAB machine & k-means distance (int8, calib., $K{=}32$) & +0.021 & 1.000  \\
+AI4I 2020 & Tiny autoencoder (int8, equal budget, calibrated) & +0.027 & 0.464  & NAB ambient & Mahalanobis (int8, calibrated) & -0.036 & 0.342  & NAB machine & k-means distance (int8, calib., $K{=}128$) & +0.098 & 0.118  \\
+AI4I 2020 & Tiny autoencoder (int8, equal budget) & +0.027 & 0.464  & NAB ambient & PCA (int8, calibrated) & +0.036 & 0.384  & Synthetic & CBLOF (int8, calibrated) & -0.000 & 1.000  \\
+AI4I 2020 & k-means distance (int8, calib., $K{=}32$) & +0.015 & 1.000  & NAB ambient & Summary LOF (int8, calibrated) & -0.011 & 1.000  & Synthetic & HBOS (int8, calibrated) & +0.000 & 1.000  \\
+AI4I 2020 & k-means distance (int8, calib., $K{=}128$) & +0.048$^{*}$ & 0.027  & NAB ambient & Tiny autoencoder (int8, equal budget, calibrated) & -0.016 & 1.000  & Synthetic & Mahalanobis (int8, calibrated) & +0.012$^{**}$ & 0.000  \\
+MIT-BIH ECG & CBLOF (int8, calibrated) & +0.058 & 1.000  & NAB ambient & Tiny autoencoder (int8, equal budget) & -0.014 & 1.000  & Synthetic & PCA (int8, calibrated) & +0.225$^{**}$ & 0.000  \\
+MIT-BIH ECG & HBOS (int8, calibrated) & +0.019 & 1.000  & NAB ambient & k-means distance (int8, calib., $K{=}32$) & -0.028 & 1.000  & Synthetic & Summary LOF (int8, calibrated) & +0.000 & 1.000  \\
+MIT-BIH ECG & Mahalanobis (int8, calibrated) & +0.080 & 0.448  & NAB ambient & k-means distance (int8, calib., $K{=}128$) & -0.008 & 1.000  & Synthetic & Tiny autoencoder (int8, equal budget, calibrated) & +0.000 & 1.000  \\
+MIT-BIH ECG & PCA (int8, calibrated) & +0.212$^{*}$ & 0.023  & NAB machine & CBLOF (int8, calibrated) & +0.023 & 1.000  & Synthetic & Tiny autoencoder (int8, equal budget) & -0.000 & 1.000  \\
+MIT-BIH ECG & Summary LOF (int8, calibrated) & +0.028 & 0.464  & NAB machine & HBOS (int8, calibrated) & +0.114 & 0.066  & Synthetic & k-means distance (int8, calib., $K{=}32$) & -0.000 & 1.000  \\
+MIT-BIH ECG & Tiny autoencoder (int8, equal budget, calibrated) & +0.015 & 1.000  & NAB machine & Mahalanobis (int8, calibrated) & -0.036 & 1.000  & Synthetic & k-means distance (int8, calib., $K{=}128$) & +0.002$^{*}$ & 0.030  \\
+\bottomrule
+\end{tabular}

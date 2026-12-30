@@ -1,0 +1,27 @@
+\begin{tabular}{lcccccc}
+\toprule
+Method & Synthetic & AI4I 2020 & NAB machine & NAB ambient & CWRU & MIT-BIH ECG \\
+\midrule
+\mug{} (int8, deployed) & 1.000\,\scriptsize$\pm$0.000 & \textbf{0.878\,\scriptsize$\pm$0.014} & 0.681\,\scriptsize$\pm$0.035 & 0.714\,\scriptsize$\pm$0.018 & 0.746\,\scriptsize$\pm$0.253 & \textbf{0.801\,\scriptsize$\pm$0.013} \\
+\mug{} (float32) & 0.999\,\scriptsize$\pm$0.001 & 0.889\,\scriptsize$\pm$0.012 & 0.663\,\scriptsize$\pm$0.044 & 0.728\,\scriptsize$\pm$0.018 & -- & 0.819\,\scriptsize$\pm$0.018 \\
+k-means distance (int8, calib., $K{=}32$) & 1.000\,\scriptsize$\pm$0.000 & 0.862\,\scriptsize$\pm$0.011 & 0.660\,\scriptsize$\pm$0.014 & 0.742\,\scriptsize$\pm$0.018 & 0.746\,\scriptsize$\pm$0.253 & 0.743\,\scriptsize$\pm$0.051 \\
+k-means distance (int8, calib., $K{=}128$) & 0.998\,\scriptsize$\pm$0.001 & 0.830\,\scriptsize$\pm$0.003 & 0.584\,\scriptsize$\pm$0.017 & 0.722\,\scriptsize$\pm$0.014 & 0.746\,\scriptsize$\pm$0.252 & 0.737\,\scriptsize$\pm$0.047 \\
+Tiny autoencoder (int8, equal budget) & 1.000\,\scriptsize$\pm$0.000 & 0.851\,\scriptsize$\pm$0.006 & \textbf{0.733\,\scriptsize$\pm$0.032} & 0.728\,\scriptsize$\pm$0.012 & \textbf{1.000\,\scriptsize$\pm$0.001} & 0.785\,\scriptsize$\pm$0.009 \\
+Tiny autoencoder (int8, equal budget, calibrated) & 1.000\,\scriptsize$\pm$0.000 & 0.851\,\scriptsize$\pm$0.006 & 0.732\,\scriptsize$\pm$0.032 & 0.730\,\scriptsize$\pm$0.010 & 0.868\,\scriptsize$\pm$0.195 & 0.785\,\scriptsize$\pm$0.009 \\
+CBLOF (int8, calibrated) & 1.000\,\scriptsize$\pm$0.000 & 0.862\,\scriptsize$\pm$0.012 & 0.658\,\scriptsize$\pm$0.016 & 0.742\,\scriptsize$\pm$0.016 & 0.746\,\scriptsize$\pm$0.253 & 0.742\,\scriptsize$\pm$0.051 \\
+Summary LOF (int8, calibrated) & 1.000\,\scriptsize$\pm$0.000 & 0.841\,\scriptsize$\pm$0.025 & 0.726\,\scriptsize$\pm$0.046 & 0.725\,\scriptsize$\pm$0.017 & -- & 0.772\,\scriptsize$\pm$0.019 \\
+OC-SVM, RBF kernel (float32) & 1.000 & 0.877 & 0.662 & 0.701 & -- & 0.818\,\scriptsize$\pm$0.008 \\
+Local Outlier Factor (float32) & 1.000 & 0.883 & 0.619 & 0.771 & -- & 0.729\,\scriptsize$\pm$0.015 \\
+Isolation Forest (float32) & 0.999\,\scriptsize$\pm$0.001 & 0.849\,\scriptsize$\pm$0.009 & 0.791\,\scriptsize$\pm$0.010 & 0.720\,\scriptsize$\pm$0.014 & -- & 0.776\,\scriptsize$\pm$0.026 \\
+Tiny autoencoder (int8, $h{=}8$) & 0.997\,\scriptsize$\pm$0.004 & 0.747\,\scriptsize$\pm$0.083 & 0.509\,\scriptsize$\pm$0.117 & 0.642\,\scriptsize$\pm$0.016 & -- & 0.674\,\scriptsize$\pm$0.022 \\
+CBLOF (float32) & 1.000 & 0.845\,\scriptsize$\pm$0.008 & 0.716\,\scriptsize$\pm$0.006 & 0.755\,\scriptsize$\pm$0.004 & -- & 0.814\,\scriptsize$\pm$0.030 \\
+Summary LOF, MiLOF-style (float32) & 1.000 & 0.829\,\scriptsize$\pm$0.035 & 0.779\,\scriptsize$\pm$0.015 & 0.735\,\scriptsize$\pm$0.008 & -- & 0.800\,\scriptsize$\pm$0.011 \\
+HBOS (float32) & 1.000 & 0.844 & 0.822 & 0.635 & -- & 0.783\,\scriptsize$\pm$0.033 \\
+HBOS (int8, calibrated) & 1.000\,\scriptsize$\pm$0.000 & 0.853 & 0.567\,\scriptsize$\pm$0.000 & 0.650\,\scriptsize$\pm$0.003 & -- & 0.782\,\scriptsize$\pm$0.033 \\
+Mahalanobis (float32) & 1.000 & 0.870\,\scriptsize$\pm$0.000 & 0.782 & 0.745 & -- & 0.741\,\scriptsize$\pm$0.021 \\
+PCA reconstruction (float32) & 0.943\,\scriptsize$\pm$0.000 & 0.762 & 0.657\,\scriptsize$\pm$0.000 & 0.642 & -- & 0.635\,\scriptsize$\pm$0.047 \\
+Half-Space Trees (float32) & 0.993\,\scriptsize$\pm$0.006 & 0.724\,\scriptsize$\pm$0.056 & 0.814\,\scriptsize$\pm$0.011 & 0.679\,\scriptsize$\pm$0.019 & -- & 0.676\,\scriptsize$\pm$0.020 \\
+Mahalanobis (int8, calibrated) & 0.987\,\scriptsize$\pm$0.000 & 0.853\,\scriptsize$\pm$0.001 & 0.717\,\scriptsize$\pm$0.001 & \textbf{0.750\,\scriptsize$\pm$0.001} & -- & 0.720\,\scriptsize$\pm$0.033 \\
+PCA (int8, calibrated) & 0.775\,\scriptsize$\pm$0.002 & 0.761\,\scriptsize$\pm$0.000 & 0.549\,\scriptsize$\pm$0.004 & 0.678\,\scriptsize$\pm$0.001 & -- & 0.589\,\scriptsize$\pm$0.049 \\
+\bottomrule
+\end{tabular}

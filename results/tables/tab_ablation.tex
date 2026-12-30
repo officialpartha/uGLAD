@@ -1,0 +1,12 @@
+\begin{tabular}{lcccccc}
+\toprule
+Dataset & global & local & fused (max) & fused (mean) & local, weighted & max + tie-break \\
+\midrule
+Synthetic & 0.989 & 0.991 & 0.987 & 0.996 & 0.991 & -- \\
+AI4I 2020 & 0.852 & 0.841 & 0.875 & 0.862 & 0.837 & -- \\
+NAB machine & 0.616 & 0.699 & 0.683 & 0.659 & 0.724 & -- \\
+NAB ambient & 0.679 & 0.716 & 0.695 & 0.708 & 0.716 & -- \\
+MIT-BIH ECG & 0.803 & 0.787 & 0.799 & 0.817 & 0.779 & -- \\
+CWRU (0 hp fold) & 0.503 & 0.500 & 0.500 & 0.503 & -- & 0.911 \\
+\bottomrule
+\end{tabular}

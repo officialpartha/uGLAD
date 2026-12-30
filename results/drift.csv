@@ -1,0 +1,46 @@
+scenario,seed,method,fpr,tpr,auroc
+S1 freq-step,0,static,0.3367,1.0,0.8317
+S1 freq-step,0,stream,0.02,1.0,0.99
+S1 freq-step,0,re-standard,0.0667,1.0,0.9667
+S1 freq-step,0,refit-250,0.0367,1.0,0.9817
+S1 freq-step,0,online k-means,0.06,1.0,0.97
+S2 load-step,0,static,0.8867,1.0,0.5567
+S2 load-step,0,stream,0.02,1.0,0.99
+S2 load-step,0,re-standard,0.0167,1.0,0.9917
+S2 load-step,0,refit-250,0.0333,1.0,0.9967
+S2 load-step,0,online k-means,0.0767,1.0,0.9617
+S3 gradual,0,static,0.2867,1.0,0.8567
+S3 gradual,0,stream,0.0267,1.0,0.9867
+S3 gradual,0,re-standard,0.02,1.0,0.99
+S3 gradual,0,refit-250,0.0433,1.0,0.9967
+S3 gradual,0,online k-means,0.0967,1.0,0.9517
+S1 freq-step,1,static,0.27,1.0,0.865
+S1 freq-step,1,stream,0.0167,1.0,0.9917
+S1 freq-step,1,re-standard,0.02,1.0,0.99
+S1 freq-step,1,refit-250,0.0133,1.0,0.9933
+S1 freq-step,1,online k-means,0.0233,1.0,0.9883
+S2 load-step,1,static,0.8833,1.0,0.5583
+S2 load-step,1,stream,0.0333,1.0,0.9833
+S2 load-step,1,re-standard,0.0467,1.0,0.9767
+S2 load-step,1,refit-250,0.0433,1.0,0.9783
+S2 load-step,1,online k-means,0.0633,1.0,0.9683
+S3 gradual,1,static,0.2133,1.0,0.8933
+S3 gradual,1,stream,0.0233,1.0,0.9883
+S3 gradual,1,re-standard,0.01,1.0,0.995
+S3 gradual,1,refit-250,0.0167,1.0,0.9917
+S3 gradual,1,online k-means,0.09,1.0,0.955
+S1 freq-step,2,static,0.2633,1.0,0.8683
+S1 freq-step,2,stream,0.03,1.0,0.985
+S1 freq-step,2,re-standard,0.0167,1.0,0.9917
+S1 freq-step,2,refit-250,0.03,1.0,0.985
+S1 freq-step,2,online k-means,0.03,1.0,0.985
+S2 load-step,2,static,0.9,1.0,0.55
+S2 load-step,2,stream,0.03,1.0,0.985
+S2 load-step,2,re-standard,0.0233,1.0,0.9883
+S2 load-step,2,refit-250,0.0467,1.0,0.9767
+S2 load-step,2,online k-means,0.12,1.0,0.94
+S3 gradual,2,static,0.2333,1.0,0.8833
+S3 gradual,2,stream,0.01,1.0,0.995
+S3 gradual,2,re-standard,0.01,1.0,0.995
+S3 gradual,2,refit-250,0.0133,1.0,0.9933
+S3 gradual,2,online k-means,0.08,1.0,0.96

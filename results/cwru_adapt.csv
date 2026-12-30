@@ -1,0 +1,21 @@
+load,seed,method,n_adapt,n_eval_normal,fpr,tpr,auroc
+0,0,static (trained on the other extreme),0,237,1.0,1.0,0.5
+0,0,stream-adapted on first half of new-load normals,118,118,0.059322033898305086,1.0,0.9703
+3,0,static (trained on the other extreme),0,473,1.0,1.0,0.5
+3,0,stream-adapted on first half of new-load normals,236,236,0.0847457627118644,1.0,0.9576
+0,1,static (trained on the other extreme),0,237,1.0,1.0,0.5
+0,1,stream-adapted on first half of new-load normals,118,118,0.0423728813559322,1.0,0.9788
+3,1,static (trained on the other extreme),0,473,1.0,1.0,0.5
+3,1,stream-adapted on first half of new-load normals,236,236,0.08898305084745763,1.0,0.9555
+0,2,static (trained on the other extreme),0,237,1.0,1.0,0.5
+0,2,stream-adapted on first half of new-load normals,118,118,0.03389830508474576,1.0,0.9831
+3,2,static (trained on the other extreme),0,473,1.0,1.0,0.5
+3,2,stream-adapted on first half of new-load normals,236,236,0.09322033898305085,1.0,0.9534
+0,3,static (trained on the other extreme),0,237,1.0,1.0,0.5
+0,3,stream-adapted on first half of new-load normals,118,118,0.05084745762711865,1.0,0.9746
+3,3,static (trained on the other extreme),0,473,1.0,1.0,0.5
+3,3,stream-adapted on first half of new-load normals,236,236,0.09745762711864407,1.0,0.9513
+0,4,static (trained on the other extreme),0,237,1.0,1.0,0.5
+0,4,stream-adapted on first half of new-load normals,118,118,0.059322033898305086,1.0,0.9703
+3,4,static (trained on the other extreme),0,473,1.0,1.0,0.5
+3,4,stream-adapted on first half of new-load normals,236,236,0.09745762711864407,1.0,0.9513

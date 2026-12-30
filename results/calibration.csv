@@ -1,0 +1,36 @@
+dataset,method,fpr_deploy,tpr_at_fpr1,tpr_at_fpr5,auroc
+synthetic,muGLAD int8,0.0292,1.0,1.0,0.9854
+synthetic,muGLAD int8 (cross-fitted cal),0.0158,1.0,1.0,0.9921
+synthetic,muGLAD float,0.0175,1.0,1.0,0.9983
+synthetic,OC-SVM (RBF),,1.0,1.0,1.0
+synthetic,LOF,,1.0,1.0,1.0
+synthetic,Isolation Forest,,0.976,0.9969,0.9986
+synthetic,k-means int8 + cal,,1.0,1.0,0.9879
+ai4i,muGLAD int8,0.0287,0.4159,0.5546,0.8974
+ai4i,muGLAD int8 (cross-fitted cal),0.0423,0.4956,0.6254,0.8963
+ai4i,muGLAD float,0.015,0.2094,0.5782,0.9033
+ai4i,OC-SVM (RBF),,0.2832,0.5221,0.8771
+ai4i,LOF,,0.3038,0.4956,0.8835
+ai4i,Isolation Forest,,0.1121,0.3333,0.842
+ai4i,k-means int8 + cal,,0.3776,0.5723,0.8718
+nab-machine,muGLAD int8,0.1237,0.1817,0.1817,0.6486
+nab-machine,muGLAD int8 (cross-fitted cal),0.0994,0.1993,0.1993,0.6484
+nab-machine,muGLAD float,0.11096520026263952,0.3616,0.3616,0.6988
+nab-machine,OC-SVM (RBF),,0.2205,0.2981,0.6621
+nab-machine,LOF,,0.1499,0.1993,0.6186
+nab-machine,Isolation Forest,,0.0494,0.3527,0.7749
+nab-machine,k-means int8 + cal,,0.7125,0.7125,0.6399
+nab-ambient,muGLAD int8,0.1715,0.533,0.533,0.704
+nab-ambient,muGLAD int8 (cross-fitted cal),0.1613,0.5055,0.5055,0.7032
+nab-ambient,muGLAD float,0.07508532423208192,0.2473,0.2473,0.747
+nab-ambient,OC-SVM (RBF),,0.1099,0.2143,0.7013
+nab-ambient,LOF,,0.1044,0.2527,0.7713
+nab-ambient,Isolation Forest,,0.033,0.2198,0.7308
+nab-ambient,k-means int8 + cal,,0.4286,0.4286,0.7496
+ecg,muGLAD int8,0.0341,0.3682,0.5066,0.7864
+ecg,muGLAD int8 (cross-fitted cal),0.0356,0.3837,0.525,0.792
+ecg,muGLAD float,,0.3194,0.5657,0.7947
+ecg,OC-SVM (RBF),,0.4409,0.5755,0.8154
+ecg,LOF,,0.3073,0.5127,0.7364
+ecg,Isolation Forest,,0.3426,0.4527,0.7672
+ecg,k-means int8 + cal,,0.5939,0.5939,0.7679
